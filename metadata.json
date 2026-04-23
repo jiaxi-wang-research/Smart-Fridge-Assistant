@@ -1,0 +1,6 @@
+{
+  "name": "Culinary Lens: Smart Fridge Assistant",
+  "description": "Snap a photo of your fridge to identify ingredients and get personalized recipe recommendations with hands-free step-by-step guidance and a smart shopping list.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
